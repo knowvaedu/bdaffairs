@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলাদেশ বিষয়াবলি</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Apply Noto Serif Bengali font */
+        body, h1, h2, h3, h4, p, a {
+            font-family: 'Noto Serif Bengali', serif;
+            color: white;
+        }
+
+        /* Section Background */
+        .section-bg {
+            background: linear-gradient(to right, #2c2c54, #474787);
+            animation: gradientShift 15s ease infinite;
+            background-size: 200% 200%;
+        }
+
+        /* Gradient Animation */
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Colorful HR Line for Section Heading (Centered) */
+        .colorful-hr-section {
+            border: 0;
+            height: 4px;
+            background: linear-gradient(to right, #ff4757, #f1c40f, #1dd1a1);
+            margin: 1rem auto;
+            width: 50%;
+            border-radius: 2px;
+        }
+
+        /* Colorful HR Line for Card Headings (Left-Aligned) */
+        .colorful-hr-card {
+            border: 0;
+            height: 4px;
+            background: linear-gradient(to right, #ff4757, #f1c40f, #1dd1a1);
+            margin: 1rem 0;
+            width: 50%;
+            border-radius: 2px;
+        }
+
+        /* Card Hover Effect */
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background-color: #1a1a1a;
+            color: white;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Button Animation */
+        .btn-anim {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background: linear-gradient(45deg, #f1c40f, #f39c12);
+            color: black;
+            font-weight: bold;
+        }
+        .btn-anim:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+        }
+        .btn-anim::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 300%;
+            height: 300%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%) scale(0);
+            transition: transform 0.5s ease;
+        }
+        .btn-anim:hover::after {
+            transform: translate(-50%, -50%) scale(1);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 font-sans">
+    <!-- Section: বাংলাদেশ বিষয়াবলি -->
+    <section class="section-bg py-16">
+        <div class="container mx-auto px-4">
+            <h1 class="text-3xl font-bold text-center mb-4 animate__animated animate__fadeInUp">বাংলাদেশ বিষয়াবলি</h1>
+            <hr class="colorful-hr-section">
+            <p class="text-center mb-12 animate__animated animate__fadeInUp animate__delay-1s">
+                টেস্টে অংশগ্রহণের পূর্বে সংশ্লিষ্ট বিষয়ে প্রস্তুতি নিন। এতে করে আপনার প্রকৃত প্রস্তুতি যাচাই সম্ভব হবে।
+            </p>
+            <div class="space-y-6">
+                <!-- Card 1 -->
+                <div class="card-hover p-6 rounded-lg shadow-md animate__animated animate__fadeInUp">
+                    <h3 class="text-xl font-semibold mb-4">পরিক্ষা নং -১</h3>
+                    <hr class="colorful-hr-card">
+                    <p class="mb-4">বিষয়: প্রাচীন বাংলার ইতিহাস (প্রাচীন থেকে ১৯৭১ সাল পর্যন্ত) | প্রশ্ন সংখ্যা: ২০০+</p>
+                    <a href="https://knowvaedu.github.io/bdat1" class="btn-anim px-4 py-2 rounded-md">পরিক্ষা দিন</a>
+                </div>
+                <!-- Card 2 -->
+                <div class="card-hover p-6 rounded-lg shadow-md animate__animated animate__fadeInUp animate__delay-1s">
+                    <h3 class="text-xl font-semibold mb-4">পরিক্ষা নং -২</h3>
+                    <hr class="colorful-hr-card">
+                    <p class="mb-4">বিষয়: বাংলাদেশের কৃষিজ সম্পদ | প্রশ্ন সংখ্যা: ১০০</p>
+                    <a href="https://knowvaedu.github.io/bdat2" class="btn-anim px-4 py-2 rounded-md">পরিক্ষা দিন</a>
+                </div>
+                <!-- Card 3 -->
+                <div class="card-hover p-6 rounded-lg shadow-md animate__animated animate__fadeInUp animate__delay-2s">
+                    <h3 class="text-xl font-semibold mb-4">পরিক্ষা নং -৩</h3>
+                    <hr class="colorful-hr-card">
+                    <p class="mb-4">বিষয়: জনসংখ্যা, জনশুমারী ও ক্ষুদ্রনৃগোষ্ঠী | প্রশ্ন সংখ্যা: ১০০</p>
+                    <a href="https://knowvaedu.github.io/bdat3" class="btn-anim px-4 py-2 rounded-md">পরিক্ষা দিন</a>
+                </div>
+                <!-- Card 4 -->
+                <div class="card-hover p-6 rounded-lg shadow-md animate__animated animate__fadeInUp animate__delay-3s">
+                    <h3 class="text-xl font-semibold mb-4">পরিক্ষা নং -৪</h3>
+                    <hr class="colorful-hr-card">
+                    <p class="mb-4">বিষয়: বাংলাদেশের অর্থনীতি | প্রশ্ন সংখ্যা: ১২৪</p>
+                    <a href="https://knowvaedu.github.io/bdat4" class="btn-anim px-4 py-2 rounded-md">পরিক্ষা দিন</a>
+                </div>
+                <!-- Card 5 -->
+                <div class="card-hover p-6 rounded-lg shadow-md animate__animated animate__fadeInUp animate__delay-4s">
+                    <h3 class="text-xl font-semibold mb-4">পরিক্ষা নং -৫</h3>
+                    <hr class="colorful-hr-card">
+                    <p class="mb-4">বিষয়: বাংলাদেশের শিল্প ও বাণিজ্য | প্রশ্ন সংখ্যা: ১০০+</p>
+                    <a href="https://knowvaedu.github.io/bdat5" class="btn-anim px-4 py-2 rounded-md">পরিক্ষা দিন</a>
+                </div>
+                <!-- Card 6 -->
+                <div class="card-hover p-6 rounded-lg shadow-md animate__animated animate__fadeInUp animate__delay-5s">
+                    <h3 class="text-xl font-semibold mb-4">পরিক্ষা নং -৬</h3>
+                    <hr class="colorful-hr-card">
+                    <p class="mb-4">বিষয়: বাংলাদেশের সংবিধান ও রাজনৈতিক ব্যবস্থা | প্রশ্ন সংখ্যা: ১৪৪</p>
+                    <a href="https://knowvaedu.github.io/bdat6" class="btn-anim px-4 py-2 rounded-md">পরিক্ষা দিন</a>
+                </div>
+                <!-- Card 7 -->
+                <div class="card-hover p-6 rounded-lg shadow-md animate__animated animate__fadeInUp animate__delay-6s">
+                    <h3 class="text-xl font-semibold mb-4">পরিক্ষা নং -৭</h3>
+                    <hr class="colorful-hr-card">
+                    <p class="mb-4">বিষয়: বাংলাদেশের সরকার ব্যবস্থা | প্রশ্ন সংখ্যা: ১০০</p>
+                    <a href="https://knowvaedu.github.io/bdat7" class="btn-anim px-4 py-2 rounded-md">পরিক্ষা দিন</a>
+                </div>
+                <!-- Card 8 -->
+                <div class="card-hover p-6 rounded-lg shadow-md animate__animated animate__fadeInUp animate__delay-7s">
+                    <h3 class="text-xl font-semibold mb-4">পরিক্ষা নং -৮</h3>
+                    <hr class="colorful-hr-card">
+                    <p class="mb-4">বিষয়: বাংলাদেশের জাতীয় অর্জন ও অন্যান্য | প্রশ্ন সংখ্যা: ২০০</p>
+                    <a href="https://knowvaedu.github.io/bdat8" class="btn-anim px-4 py-2 rounded-md">পরিক্ষা দিন</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
